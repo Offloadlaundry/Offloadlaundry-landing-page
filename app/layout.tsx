@@ -1,9 +1,13 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
+import Script from "next/script";
 import "./globals.css";
+
+const GTM_ID = "GTM-MNVQ9WZJ";
 
 export const metadata: Metadata = {
   title: "OFFLOAD Laundry — Laundry Beres, Waktu Lebih Bebas.",
-  description: "OFFLOAD Laundry hadir di SCBD, Jakarta Selatan. Daftar early access untuk jadi yang pertama tahu.",
+  description:
+    "OFFLOAD Laundry hadir di SCBD, Jakarta Selatan. Daftar early access untuk jadi yang pertama tahu.",
   icons: {
     icon: [
       { url: "/favicon-512.png", sizes: "512x512", type: "image/png" },
@@ -24,7 +28,29 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="id">
-      <body className="antialiased bg-background text-text overflow-x-hidden">{children}</body>
+      <head>
+        <Script
+          id="gtm-loader"
+          src={`https://www.googletagmanager.com/gtm.js?id=${GTM_ID}`}
+          strategy="afterInteractive"
+        />
+        <Script id="gtm-datalayer" strategy="afterInteractive">
+          {`window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());`}
+        </Script>
+      </head>
+      <body className="antialiased bg-background text-text overflow-x-hidden">
+        <noscript>
+          <iframe
+            src={`https://www.googletagmanager.com/ns.html?id=${GTM_ID}`}
+            height="0"
+            width="0"
+            style={{ display: "none", visibility: "hidden" }}
+          />
+        </noscript>
+        {children}
+      </body>
     </html>
   );
 }
