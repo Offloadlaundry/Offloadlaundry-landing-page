@@ -8,6 +8,9 @@ export const metadata: Metadata = {
   title: "OFFLOAD Laundry — Laundry Beres, Waktu Lebih Bebas.",
   description:
     "OFFLOAD Laundry hadir di SCBD, Jakarta Selatan. Daftar early access untuk jadi yang pertama tahu.",
+  verification: {
+    google: "5ZfjAcUbl3Focg0v3uINUCwgd1r4tBqXHPM_Isvlwj8",
+  },
   icons: {
     icon: [
       { url: "/favicon-512.png", sizes: "512x512", type: "image/png" },
