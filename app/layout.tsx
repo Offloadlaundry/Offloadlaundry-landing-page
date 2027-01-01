@@ -5,7 +5,7 @@ import "./globals.css";
 const GTM_ID = "GTM-MNVQ9WZJ";
 
 export const metadata: Metadata = {
-  title: "OFFLOAD Laundry — Laundry Beres, Waktu Lebih Bebas.",
+  title: "OFFLOAD Laundry — More Time for What Matters.",
   description:
     "OFFLOAD Laundry hadir di Kuningan, Jakarta Selatan. Daftar early access untuk jadi yang pertama tahu.",
   verification: {

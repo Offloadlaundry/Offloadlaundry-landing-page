@@ -150,7 +150,7 @@ Suggested copy:
 SEGERA HADIR DI Kuningan, Jakarta Selatan
 
 **Headline:**\
-Laundry Beres, Waktu Lebih Bebas.
+More Time for What Matters.
 
 **Supporting copy:**\
 Rutinitas sudah cukup padat. Urusan laundry seharusnya nggak ikut bikin
@@ -515,7 +515,7 @@ Sekarang lengkapi seluruh section landing page OffLoad Laundry dengan copywritin
 
 HERO:
 Eyebrow: SEGERA HADIR DI Kuningan, Jakarta Selatan
-Headline: Laundry Beres, Waktu Lebih Bebas.
+Headline: More Time for What Matters.
 Supporting copy:
 "Rutinitas sudah cukup padat. Urusan laundry seharusnya nggak ikut bikin repot. OffLoad Laundry sedang menyiapkan layanan laundry online yang praktis untuk membantu kamu punya lebih banyak waktu untuk hal yang penting."
 

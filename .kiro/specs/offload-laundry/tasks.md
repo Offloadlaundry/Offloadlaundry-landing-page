@@ -48,7 +48,7 @@ The plan follows the design's folder structure (app/, components/, lib/, content
     - _Requirements: 12.2, 12.3 (data model constraints), 7.1 (form fields)_
 
   - [ ] 2.2 Create content data files
-    - Create content/sections.ts with all section content from requirements: HeroContent (eyebrow "SEGERA HADIR DI Kuningan, Jakarta Selatan", headline "Laundry Beres, Waktu Lebih Bebas.", supporting copy, form heading "Jadi yang Pertama Tahu!", form supporting text), ProblemSolutionContent (headline "Waktu Kamu Terlalu Berharga untuk Habis Mengurus Laundry." + 3 benefit cards: "Lebih Praktis", "Lebih Banyak Waktu", "Lebih Mudah Diakses"), HowItWorksContent (headline "Pengalaman Laundry, Kini Lebih Sederhana." + 3 steps: "Kenali Kebutuhan Laundry Kamu", "Proses yang Lebih Praktis", "Kembali ke Aktivitas Kamu"), BrandValueContent (headline "Bukan Cuma Soal Pakaian Bersih. Ini Soal Waktu Kamu."), EarlyAccessCTAContent (headline "Jadi yang Pertama Tahu." + button "Gabung Early Access"), FooterContent (wordmark, description "Pengalaman laundry yang lebih sederhana akan hadir di Kuningan, Jakarta Selatan.", nav links, Privacy Policy link, copyright "© 2026 OffLoad Laundry. Hak Cipta Dilindungi.")
+    - Create content/sections.ts with all section content from requirements: HeroContent (eyebrow "SEGERA HADIR DI Kuningan, Jakarta Selatan", headline "More Time for What Matters.", supporting copy, form heading "Jadi yang Pertama Tahu!", form supporting text), ProblemSolutionContent (headline "Waktu Kamu Terlalu Berharga untuk Habis Mengurus Laundry." + 3 benefit cards: "Lebih Praktis", "Lebih Banyak Waktu", "Lebih Mudah Diakses"), HowItWorksContent (headline "Pengalaman Laundry, Kini Lebih Sederhana." + 3 steps: "Kenali Kebutuhan Laundry Kamu", "Proses yang Lebih Praktis", "Kembali ke Aktivitas Kamu"), BrandValueContent (headline "Bukan Cuma Soal Pakaian Bersih. Ini Soal Waktu Kamu."), EarlyAccessCTAContent (headline "Jadi yang Pertama Tahu." + button "Gabung Early Access"), FooterContent (wordmark, description "Pengalaman laundry yang lebih sederhana akan hadir di Kuningan, Jakarta Selatan.", nav links, Privacy Policy link, copyright "© 2026 OffLoad Laundry. Hak Cipta Dilindungi.")
     - Create content/faq.ts with 5 FAQ items (questions and answers from project brief, rebranded to OffLoad Laundry)
     - Create content/privacy-policy.ts with Privacy Policy draft text from project brief (rebranded to OffLoad Laundry)
     - Ensure all copy is in Bahasa Indonesia (English only where it reads more naturally for specific headlines or labels)
@@ -221,7 +221,7 @@ The plan follows the design's folder structure (app/, components/, lib/, content
 - [ ] 8. Implement section components
   - [ ] 8.1 Create HeroSection component
     - Create components/sections/HeroSection.tsx
-    - Display eyebrow "SEGERA HADIR DI Kuningan, Jakarta Selatan", headline "Laundry Beres, Waktu Lebih Bebas.", supporting copy from content
+    - Display eyebrow "SEGERA HADIR DI Kuningan, Jakarta Selatan", headline "More Time for What Matters.", supporting copy from content
     - Import and render LeadForm component from components/forms/LeadForm.tsx
     - Ensure hero content and form fit above the fold at 1280x720 desktop and 360x640 mobile
     - _Requirements: 2.1, 2.2, 2.3_

@@ -47,7 +47,7 @@ Scope includes: the single-page layout, lead form, Google Sheets integration, Pr
 
 1. WHEN the OffLoad_Laundry_Landing_Page loads on a desktop Viewport at least 1280px wide and 720px tall, THE Hero_Section SHALL display the headline, supporting copy, and Lead_Form entirely within the Above_the_Fold area.
 2. WHEN the OffLoad_Laundry_Landing_Page loads on a mobile Viewport at least 360px wide and 640px tall, THE Hero_Section SHALL display the Lead_Form input fields and submit button within the Above_the_Fold area.
-3. THE Hero_Section SHALL display the eyebrow text "SEGERA HADIR DI Kuningan, Jakarta Selatan", the headline "Laundry Beres, Waktu Lebih Bebas.", and the supporting copy defined in the project brief.
+3. THE Hero_Section SHALL display the eyebrow text "SEGERA HADIR DI Kuningan, Jakarta Selatan", the headline "More Time for What Matters.", and the supporting copy defined in the project brief.
 
 ### Requirement 3: Header Navigation
 
