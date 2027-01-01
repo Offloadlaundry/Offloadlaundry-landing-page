@@ -7,7 +7,7 @@ const GTM_ID = "GTM-MNVQ9WZJ";
 export const metadata: Metadata = {
   title: "OFFLOAD Laundry — Laundry Beres, Waktu Lebih Bebas.",
   description:
-    "OFFLOAD Laundry hadir di Jakarta Selatan. Daftar early access untuk jadi yang pertama tahu.",
+    "OFFLOAD Laundry hadir di Kuningan, Jakarta Selatan. Daftar early access untuk jadi yang pertama tahu.",
   verification: {
     google: "5ZfjAcUbl3Focg0v3uINUCwgd1r4tBqXHPM_Isvlwj8",
   },

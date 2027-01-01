@@ -43,7 +43,7 @@ konfirmasi bahwa data telah diterima.
 
 -   Individu dan profesional dengan aktivitas harian yang padat.
 -   Young professionals, pekerja kantoran, mahasiswa, dan penghuni area
-    Jakarta Selatan.
+    Kuningan, Jakarta Selatan.
 -   Orang yang ingin urusan laundry terasa lebih praktis dan tidak
     menyita waktu.
 
@@ -147,7 +147,7 @@ dan mobile.
 Suggested copy:
 
 **Eyebrow:**\
-SEGERA HADIR DI JAKARTA SELATAN
+SEGERA HADIR DI Kuningan, Jakarta Selatan
 
 **Headline:**\
 Laundry Beres, Waktu Lebih Bebas.
@@ -212,7 +212,7 @@ untuk hal yang lebih berarti.
 
 **3. Lebih Mudah Diakses**\
 OffLoad Laundry sedang dipersiapkan untuk menemani kebutuhan laundry
-masyarakat Jakarta Selatan.
+masyarakat Kuningan, Jakarta Selatan.
 
 Catatan: Jangan menulis klaim operasional yang belum dikonfirmasi,
 seperti pickup/delivery gratis, same-day service, express service, harga
@@ -269,7 +269,7 @@ sebelumnya.
 Be Among the First to Know.
 
 **Supporting copy:**\
-OffLoad Laundry sedang dalam perjalanan menuju Jakarta Selatan.
+OffLoad Laundry sedang dalam perjalanan menuju Kuningan, Jakarta Selatan.
 Bergabunglah dalam daftar early access dan jadi salah satu orang pertama
 yang mendapatkan kabar saat kami siap meluncur.
 
@@ -291,7 +291,7 @@ Belum. Saat ini OffLoad Laundry masih dalam tahap pre-launch dan belum
 menerima pesanan. Kami sedang mempersiapkan layanan sebelum resmi hadir.
 
 **3. Di mana OffLoad Laundry akan tersedia?**\
-OffLoad Laundry sedang dipersiapkan untuk area Jakarta Selatan. Informasi
+OffLoad Laundry sedang dipersiapkan untuk area Kuningan, Jakarta Selatan. Informasi
 cakupan layanan lebih detail akan diumumkan menjelang peluncuran.
 
 **4. Bagaimana cara mendapatkan informasi peluncurannya?**\
@@ -471,7 +471,7 @@ melanjutkan ke tahap berikutnya.
 Copy prompt berikut ke Kiro:
 
 ``` text
-Saya ingin membangun landing page untuk OffLoad Laundry, sebuah online laundry service yang berbasis di Jakarta Selatan dan saat ini masih dalam tahap pre-launch.
+Saya ingin membangun landing page untuk OffLoad Laundry, sebuah online laundry service yang berbasis di Kuningan, Jakarta Selatan dan saat ini masih dalam tahap pre-launch.
 
 Tujuan website adalah memperkenalkan brand, membangun ketertarikan, dan mengumpulkan early access leads sebelum layanan resmi diluncurkan.
 
@@ -514,7 +514,7 @@ Setelah skeleton disetujui, gunakan prompt:
 Sekarang lengkapi seluruh section landing page OffLoad Laundry dengan copywriting final berdasarkan brief berikut.
 
 HERO:
-Eyebrow: SEGERA HADIR DI JAKARTA SELATAN
+Eyebrow: SEGERA HADIR DI Kuningan, Jakarta Selatan
 Headline: Laundry Beres, Waktu Lebih Bebas.
 Supporting copy:
 "Rutinitas sudah cukup padat. Urusan laundry seharusnya nggak ikut bikin repot. OffLoad Laundry sedang menyiapkan layanan laundry online yang praktis untuk membantu kamu punya lebih banyak waktu untuk hal yang penting."
@@ -550,7 +550,7 @@ Jelaskan brand belief OffLoad Laundry secara singkat dan emosional.
 EARLY ACCESS CTA:
 Headline: Be Among the First to Know.
 Supporting copy:
-"OffLoad Laundry sedang dalam perjalanan menuju Jakarta Selatan. Bergabunglah dalam daftar early access dan jadi salah satu orang pertama yang mendapatkan kabar saat kami siap meluncur."
+"OffLoad Laundry sedang dalam perjalanan menuju Kuningan, Jakarta Selatan. Bergabunglah dalam daftar early access dan jadi salah satu orang pertama yang mendapatkan kabar saat kami siap meluncur."
 Button: Gabung Early Access
 
 FAQ:
@@ -780,4 +780,4 @@ Hal-hal berikut masih perlu dikonfirmasi sebelum production launch:
 
 Selama informasi tersebut belum tersedia, gunakan copy yang aman dan
 tidak membuat janji operasional. Pertahankan positioning OffLoad Laundry
-sebagai layanan laundry online yang **segera hadir di Jakarta Selatan**.
+sebagai layanan laundry online yang **segera hadir di Kuningan, Jakarta Selatan**.

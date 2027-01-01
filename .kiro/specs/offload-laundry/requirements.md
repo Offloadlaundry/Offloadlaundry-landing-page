@@ -2,7 +2,7 @@
 
 ## Introduction
 
-OffLoad Laundry is a premium online laundry service based in Jakarta Selatan that is currently in pre-launch. The service targets the middle and upper-middle market segments who value convenience, quality, and time savings. This feature defines a single-page landing website that introduces the OffLoad Laundry brand, builds awareness, and collects early access leads before the service officially launches.
+OffLoad Laundry is a premium online laundry service based in Kuningan, Jakarta Selatan that is currently in pre-launch. The service targets the middle and upper-middle market segments who value convenience, quality, and time savings. This feature defines a single-page landing website that introduces the OffLoad Laundry brand, builds awareness, and collects early access leads before the service officially launches.
 
 The primary objective is to collect leads from people interested in joining the OffLoad Laundry early community. The primary conversion is a visitor filling a lead form with exactly two fields, Full Name and Instagram Username, after which the page displays a Thank You pop-up confirming the data was received.
 
@@ -47,7 +47,7 @@ Scope includes: the single-page layout, lead form, Google Sheets integration, Pr
 
 1. WHEN the OffLoad_Laundry_Landing_Page loads on a desktop Viewport at least 1280px wide and 720px tall, THE Hero_Section SHALL display the headline, supporting copy, and Lead_Form entirely within the Above_the_Fold area.
 2. WHEN the OffLoad_Laundry_Landing_Page loads on a mobile Viewport at least 360px wide and 640px tall, THE Hero_Section SHALL display the Lead_Form input fields and submit button within the Above_the_Fold area.
-3. THE Hero_Section SHALL display the eyebrow text "SEGERA HADIR DI Jakarta Selatan", the headline "Laundry Beres, Waktu Lebih Bebas.", and the supporting copy defined in the project brief.
+3. THE Hero_Section SHALL display the eyebrow text "SEGERA HADIR DI Kuningan, Jakarta Selatan", the headline "Laundry Beres, Waktu Lebih Bebas.", and the supporting copy defined in the project brief.
 
 ### Requirement 3: Header Navigation
 
@@ -228,7 +228,7 @@ Scope includes: the single-page layout, lead form, Google Sheets integration, Pr
 
 ### Requirement 19: Website Language
 
-**User Story:** As a visitor in Jakarta Selatan, I want the page in Bahasa Indonesia, so that I can understand the content naturally.
+**User Story:** As a visitor in Kuningan, Jakarta Selatan, I want the page in Bahasa Indonesia, so that I can understand the content naturally.
 
 #### Acceptance Criteria
 
@@ -254,4 +254,4 @@ Scope includes: the single-page layout, lead form, Google Sheets integration, Pr
 2. THE How_It_Works_Section SHALL display the headline "Pengalaman Laundry, Kini Lebih Sederhana." and three conceptual steps titled "Kenali Kebutuhan Laundry Kamu", "Proses yang Lebih Praktis", and "Kembali ke Aktivitas Kamu".
 3. THE Brand_Value_Section SHALL display the headline "Bukan Cuma Soal Pakaian Bersih. Ini Soal Waktu Kamu." with a supporting visual.
 4. THE Early_Access_CTA_Section SHALL display the headline "Jadi yang Pertama Tahu." and a "Gabung Early Access" button.
-5. THE Footer SHALL display the OffLoad Laundry wordmark, the short description "Pengalaman laundry yang lebih sederhana akan hadir di Jakarta Selatan.", the navigation links, a Privacy Policy link, and the copyright "© 2026 OffLoad Laundry. Hak Cipta Dilindungi.".
+5. THE Footer SHALL display the OffLoad Laundry wordmark, the short description "Pengalaman laundry yang lebih sederhana akan hadir di Kuningan, Jakarta Selatan.", the navigation links, a Privacy Policy link, and the copyright "© 2026 OffLoad Laundry. Hak Cipta Dilindungi.".
