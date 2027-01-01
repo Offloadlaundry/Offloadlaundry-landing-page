@@ -10,7 +10,6 @@ export const metadata: Metadata = {
     "OFFLOAD Laundry hadir di Kuningan, Jakarta Selatan. Daftar early access untuk jadi yang pertama tahu.",
   verification: {
     google: "5ZfjAcUbl3Focg0v3uINUCwgd1r4tBqXHPM_Isvlwj8",
-    "facebook-domain-verification" content="o8lsn7c8y59ox14ph2l6v7da313qgq"
   },
   icons: {
     icon: [
