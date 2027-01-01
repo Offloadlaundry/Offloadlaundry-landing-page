@@ -2,7 +2,7 @@
 
 ## Overview
 
-Dokumen ini mendefinisikan desain teknis untuk landing page OffLoad Laundry, sebuah layanan laundry premium berbasis online yang berada dalam tahap pre-launch di SCBD, Jakarta Selatan. Landing page ini bertujuan memperkenalkan brand OffLoad Laundry, membangun awareness, dan mengumpulkan early access leads melalui sebuah lead form sederhana dengan dua field: Nama Lengkap dan Instagram Username.
+Dokumen ini mendefinisikan desain teknis untuk landing page OffLoad Laundry, sebuah layanan laundry premium berbasis online yang berada dalam tahap pre-launch di Jakarta Selatan. Landing page ini bertujuan memperkenalkan brand OffLoad Laundry, membangun awareness, dan mengumpulkan early access leads melalui sebuah lead form sederhana dengan dua field: Nama Lengkap dan Instagram Username.
 
 Desain ini mencakup seluruh 21 requirement dan 79 acceptance criteria yang telah disetujui dalam `requirements.md`. Pendekatannya adalah membangun single-page application yang terasa seperti website brand premium yang siap menyambut calon pelanggan, bukan template atau halaman tugas, dan yang pastinya tidak menyiratkan layanan sudah bisa dipesan.
 
